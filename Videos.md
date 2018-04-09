@@ -1,4 +1,4 @@
-## Quake2Lithium Video
+## Quake2Lithium
 
 [![Quake2Lithium](https://img.youtube.com/vi/tSd5BcA0TLQ/0.jpg)](https://www.youtube.com/watch?v=tSd5BcA0TLQ)
 
