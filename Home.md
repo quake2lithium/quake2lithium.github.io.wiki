@@ -6,6 +6,8 @@ Source Repository: https://github.com/mattayres/li2mod
 
 Downloads: https://github.com/quake2lithium/quake2lithium.github.io/tree/master/downloads
 
+Alternative Download link: https://drive.google.com/drive/folders/1xClEJka70KumTmzC_ZDuQbVL1qEPyxMF
+
 Changelog:
 
 v1.31 - Sep 2010
