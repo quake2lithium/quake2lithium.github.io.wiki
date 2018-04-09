@@ -8,9 +8,9 @@ https://github.com/quake2lithium/quake2lithium.github.io/tree/master/downloads/C
 
 https://github.com/quake2lithium/quake2lithium.github.io/tree/master/downloads/Map%20Paks
 
-## Step 3 - Install a Map Pack
+## Step 3 - Setup your autoexec.cfg 
 
-Setup your autoexec.cfg and add Lithium II specific bindings. Your autoexec.cfg file should be placed in your baseq2 folder.
+The autoexec.cfg file contains your key bindings and should be placed in your baseq2 folder.
 
 For advanced configs, [see here](https://github.com/quake2lithium/quake2lithium.github.io/tree/master/downloads/Player%20Configs).
 
