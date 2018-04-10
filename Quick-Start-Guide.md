@@ -1,3 +1,5 @@
+Alternative link for downloads: https://drive.google.com/drive/folders/1xClEJka70KumTmzC_ZDuQbVL1qEPyxMF
+
 ## Step 1 - Install a Quake2 client
 
 The Windows r1q2 Starter Pack is suggested.
